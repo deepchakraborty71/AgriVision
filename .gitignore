@@ -1,0 +1,18 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Frontend
+node_modules/
+dist/
+
+# Logs and env files
+*.log
+.env
+.env.local
